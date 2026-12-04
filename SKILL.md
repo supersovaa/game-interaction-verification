@@ -7,6 +7,14 @@ description: Use only when checking whether multiple game rules or effects can i
 
 Use this skill when deciding whether multiple game rules or effects can legally interact to produce a stated outcome.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| テスト・検証 | ゲームルールや効果の組合せを検証する |
+| 調査・比較 | ゲームルールや効果の組合せが成立するか調べる |
+| レビュー | ゲームルールや効果の組合せをレビューする |
+
 ## Establish authoritative inputs
 
 Read the applicable rules and exact effect texts before deriving a result. Use the repository’s adopted rule and card sources where available.
